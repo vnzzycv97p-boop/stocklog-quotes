@@ -1,449 +1,449 @@
 {
-  "updated": "2026-12-09T05:57:26.696106+00:00",
+  "updated": "2026-12-10T09:49:17.147047+00:00",
   "quotes": {
     "LLY": {
-      "price": "1424.10",
-      "change": "-0.31%",
-      "prevClose": "1428.54",
-      "prevVolume": "2948800"
+      "price": "1407.69",
+      "change": "-1.15%",
+      "prevClose": "1424.10",
+      "prevVolume": "2470800"
     },
     "AMD": {
-      "price": "418.96",
-      "change": "-2.27%",
-      "prevClose": "428.69",
-      "prevVolume": "22091100"
+      "price": "437.85",
+      "change": "+4.51%",
+      "prevClose": "418.96",
+      "prevVolume": "19782500"
     },
     "AGX": {
-      "price": "302.36",
-      "change": "-0.16%",
-      "prevClose": "302.85",
-      "prevVolume": "382300"
+      "price": "315.47",
+      "change": "+4.34%",
+      "prevClose": "302.36",
+      "prevVolume": "188700"
     },
     "BAND": {
-      "price": "40.48",
-      "change": "+4.12%",
-      "prevClose": "38.88",
-      "prevVolume": "623400"
+      "price": "39.55",
+      "change": "-2.3%",
+      "prevClose": "40.48",
+      "prevVolume": "480800"
     },
     "BE": {
-      "price": "188.74",
-      "change": "-3.34%",
-      "prevClose": "195.27",
-      "prevVolume": "14910700"
+      "price": "193.59",
+      "change": "+2.57%",
+      "prevClose": "188.74",
+      "prevVolume": "12354000"
     },
     "SNDK": {
-      "price": "89.60",
-      "change": "-1.35%",
-      "prevClose": "90.83",
-      "prevVolume": "118468500"
+      "price": "93.42",
+      "change": "+4.26%",
+      "prevClose": "89.60",
+      "prevVolume": "90911100"
     },
     "HUT": {
-      "price": "57.31",
-      "change": "+1.25%",
-      "prevClose": "56.60",
-      "prevVolume": "3958200"
+      "price": "62.49",
+      "change": "+9.04%",
+      "prevClose": "57.31",
+      "prevVolume": "3623100"
     },
     "TTMI": {
-      "price": "60.82",
-      "change": "+0.96%",
-      "prevClose": "60.24",
-      "prevVolume": "2855100"
+      "price": "63.79",
+      "change": "+4.88%",
+      "prevClose": "60.82",
+      "prevVolume": "2541100"
     },
     "MXL": {
-      "price": "41.77",
-      "change": "-1.95%",
-      "prevClose": "42.60",
-      "prevVolume": "1670500"
+      "price": "44.90",
+      "change": "+7.49%",
+      "prevClose": "41.77",
+      "prevVolume": "1381700"
     },
     "STX": {
-      "price": "513.79",
-      "change": "+0.82%",
-      "prevClose": "509.63",
-      "prevVolume": "2770200"
+      "price": "537.92",
+      "change": "+4.7%",
+      "prevClose": "513.79",
+      "prevVolume": "2260800"
     },
     "MU": {
-      "price": "665.15",
-      "change": "-1.91%",
-      "prevClose": "678.12",
-      "prevVolume": "31010300"
+      "price": "739.08",
+      "change": "+11.11%",
+      "prevClose": "665.15",
+      "prevVolume": "25325500"
     },
     "VIAV": {
-      "price": "31.68",
-      "change": "+5.53%",
-      "prevClose": "30.02",
-      "prevVolume": "5093200"
+      "price": "32.46",
+      "change": "+2.46%",
+      "prevClose": "31.68",
+      "prevVolume": "4340800"
     },
     "AAOI": {
-      "price": "35.22",
-      "change": "-0.65%",
-      "prevClose": "35.45",
-      "prevVolume": "8182100"
+      "price": "37.02",
+      "change": "+5.11%",
+      "prevClose": "35.22",
+      "prevVolume": "6432900"
     },
     "LITE": {
-      "price": "557.22",
-      "change": "+0.89%",
-      "prevClose": "552.29",
-      "prevVolume": "3455900"
+      "price": "582.62",
+      "change": "+4.56%",
+      "prevClose": "557.22",
+      "prevVolume": "3170900"
     },
     "LRCX": {
-      "price": "188.97",
-      "change": "-0.76%",
-      "prevClose": "190.42",
-      "prevVolume": "10851100"
+      "price": "191.72",
+      "change": "+1.46%",
+      "prevClose": "188.97",
+      "prevVolume": "8864800"
     },
     "KEYS": {
-      "price": "295.17",
-      "change": "+1.6%",
-      "prevClose": "290.51",
-      "prevVolume": "1390100"
+      "price": "300.67",
+      "change": "+1.86%",
+      "prevClose": "295.17",
+      "prevVolume": "1240600"
     },
     "VPG": {
-      "price": "49.42",
-      "change": "+2.4%",
-      "prevClose": "48.26",
-      "prevVolume": "146000"
+      "price": "49.50",
+      "change": "+0.16%",
+      "prevClose": "49.42",
+      "prevVolume": "183100"
     },
     "SPOT": {
-      "price": "646.42",
-      "change": "+1.07%",
-      "prevClose": "639.60",
-      "prevVolume": "976400"
+      "price": "648.36",
+      "change": "+0.3%",
+      "prevClose": "646.42",
+      "prevVolume": "870500"
     },
     "CIEN": {
-      "price": "263.74",
-      "change": "-2.46%",
-      "prevClose": "270.39",
-      "prevVolume": "2545000"
+      "price": "264.25",
+      "change": "+0.19%",
+      "prevClose": "263.74",
+      "prevVolume": "2736700"
     },
     "MS": {
-      "price": "168.50",
-      "change": "+0.72%",
-      "prevClose": "167.29",
-      "prevVolume": "7467100"
+      "price": "168.44",
+      "change": "-0.04%",
+      "prevClose": "168.50",
+      "prevVolume": "5684800"
     },
     "TXN": {
-      "price": "276.17",
-      "change": "+0.68%",
-      "prevClose": "274.31",
-      "prevVolume": "6687400"
+      "price": "284.52",
+      "change": "+3.02%",
+      "prevClose": "276.17",
+      "prevVolume": "5420100"
     },
     "GS": {
-      "price": "806.23",
-      "change": "+0.59%",
-      "prevClose": "801.50",
-      "prevVolume": "2028800"
+      "price": "816.21",
+      "change": "+1.24%",
+      "prevClose": "806.23",
+      "prevVolume": "2829200"
     },
     "WULF": {
-      "price": "10.56",
-      "change": "-0.38%",
-      "prevClose": "10.60",
-      "prevVolume": "44784800"
+      "price": "11.19",
+      "change": "+5.97%",
+      "prevClose": "10.56",
+      "prevVolume": "38423500"
     },
     "LWLG": {
-      "price": "3.07",
-      "change": "+2.68%",
-      "prevClose": "2.99",
-      "prevVolume": "1990000"
+      "price": "3.09",
+      "change": "+0.65%",
+      "prevClose": "3.07",
+      "prevVolume": "2226800"
     },
     "SILC": {
-      "price": "42.65",
-      "change": "-5.97%",
-      "prevClose": "45.36",
-      "prevVolume": "1157100"
+      "price": "43.09",
+      "change": "+1.03%",
+      "prevClose": "42.65",
+      "prevVolume": "667200"
     },
     "DELL": {
-      "price": "341.99",
-      "change": "+2.35%",
-      "prevClose": "334.14",
-      "prevVolume": "8195300"
+      "price": "354.01",
+      "change": "+3.51%",
+      "prevClose": "341.99",
+      "prevVolume": "6251600"
     },
     "IBM": {
-      "price": "286.19",
-      "change": "+6.76%",
-      "prevClose": "268.08",
-      "prevVolume": "5861500"
+      "price": "283.59",
+      "change": "-0.91%",
+      "prevClose": "286.19",
+      "prevVolume": "9425000"
     },
     "SNOW": {
-      "price": "298.28",
-      "change": "+5.57%",
-      "prevClose": "282.53",
-      "prevVolume": "5009600"
+      "price": "292.24",
+      "change": "-2.02%",
+      "prevClose": "298.28",
+      "prevVolume": "5805700"
     },
     "STAK": {
-      "price": "1.43",
-      "change": "-29.56%",
-      "prevClose": "2.03",
-      "prevVolume": "6973300"
+      "price": "1.17",
+      "change": "-18.18%",
+      "prevClose": "1.43",
+      "prevVolume": "37121600"
     },
     "NCEW": {
-      "price": "18.11",
-      "change": "+6.53%",
-      "prevClose": "17.00",
-      "prevVolume": "1000"
+      "price": "17.40",
+      "change": "-3.92%",
+      "prevClose": "18.11",
+      "prevVolume": "1800"
     },
     "INTC": {
-      "price": "55.35",
-      "change": "-0.52%",
-      "prevClose": "55.64",
-      "prevVolume": "86220600"
+      "price": "57.55",
+      "change": "+3.97%",
+      "prevClose": "55.35",
+      "prevVolume": "67540000"
     },
     "SPY": {
-      "price": "724.36",
-      "change": "+0.45%",
-      "prevClose": "721.14",
-      "prevVolume": "40041200"
+      "price": "724.75",
+      "change": "+0.05%",
+      "prevClose": "724.36",
+      "prevVolume": "33818600"
     },
     "TJX": {
-      "price": "136.87",
-      "change": "-0.29%",
-      "prevClose": "137.27",
-      "prevVolume": "7602100"
+      "price": "137.61",
+      "change": "+0.54%",
+      "prevClose": "136.87",
+      "prevVolume": "4977600"
     },
     "KLAC": {
-      "price": "139.71",
-      "change": "-0.34%",
-      "prevClose": "140.18",
-      "prevVolume": "10608500"
+      "price": "143.60",
+      "change": "+2.78%",
+      "prevClose": "139.71",
+      "prevVolume": "7813800"
     },
     "AXTI": {
-      "price": "33.36",
-      "change": "-1.07%",
-      "prevClose": "33.72",
-      "prevVolume": "6765200"
+      "price": "34.62",
+      "change": "+3.78%",
+      "prevClose": "33.36",
+      "prevVolume": "4495800"
     },
     "TD": {
-      "price": "113.38",
-      "change": "+1.51%",
-      "prevClose": "111.69",
-      "prevVolume": "1280900"
+      "price": "112.54",
+      "change": "-0.74%",
+      "prevClose": "113.38",
+      "prevVolume": "962200"
     },
     "RGTI": {
-      "price": "10.94",
-      "change": "+0.55%",
-      "prevClose": "10.88",
-      "prevVolume": "26068700"
+      "price": "11.30",
+      "change": "+3.29%",
+      "prevClose": "10.94",
+      "prevVolume": "22304900"
     },
     "PWR": {
-      "price": "621.05",
-      "change": "-0.26%",
-      "prevClose": "622.69",
-      "prevVolume": "1610500"
+      "price": "640.31",
+      "change": "+3.1%",
+      "prevClose": "621.05",
+      "prevVolume": "1174500"
     },
     "PGY": {
-      "price": "14.90",
-      "change": "+0.61%",
-      "prevClose": "14.81",
-      "prevVolume": "1215700"
+      "price": "15.49",
+      "change": "+3.96%",
+      "prevClose": "14.90",
+      "prevVolume": "912000"
     },
     "RKLB": {
-      "price": "57.14",
-      "change": "+4.86%",
-      "prevClose": "54.49",
-      "prevVolume": "11259300"
+      "price": "58.06",
+      "change": "+1.61%",
+      "prevClose": "57.14",
+      "prevVolume": "12016900"
     },
     "VICR": {
-      "price": "134.00",
-      "change": "+1.66%",
-      "prevClose": "131.81",
-      "prevVolume": "589000"
+      "price": "132.81",
+      "change": "-0.89%",
+      "prevClose": "134.00",
+      "prevVolume": "472100"
     },
     "WDC": {
-      "price": "298.52",
-      "change": "-0.1%",
-      "prevClose": "298.83",
-      "prevVolume": "4111800"
+      "price": "315.12",
+      "change": "+5.56%",
+      "prevClose": "298.52",
+      "prevVolume": "3768000"
     },
     "UMC": {
-      "price": "13.34",
-      "change": "+0.53%",
-      "prevClose": "13.27",
-      "prevVolume": "12029700"
+      "price": "13.63",
+      "change": "+2.17%",
+      "prevClose": "13.34",
+      "prevVolume": "6761200"
     },
     "AAPL": {
-      "price": "354.05",
-      "change": "+1.31%",
-      "prevClose": "349.46",
-      "prevVolume": "30014900"
+      "price": "352.27",
+      "change": "-0.5%",
+      "prevClose": "354.05",
+      "prevVolume": "38081400"
     },
     "NVDA": {
-      "price": "129.86",
-      "change": "-0.77%",
-      "prevClose": "130.87",
-      "prevVolume": "330417400"
+      "price": "132.82",
+      "change": "+2.28%",
+      "prevClose": "129.86",
+      "prevVolume": "232135800"
     },
     "SMCI": {
-      "price": "22.34",
-      "change": "-3.21%",
-      "prevClose": "23.08",
-      "prevVolume": "28824000"
+      "price": "23.87",
+      "change": "+6.85%",
+      "prevClose": "22.34",
+      "prevVolume": "49252300"
     },
     "HPE": {
-      "price": "47.18",
-      "change": "+7.3%",
-      "prevClose": "43.97",
-      "prevVolume": "19761700"
+      "price": "47.15",
+      "change": "+0.3%",
+      "prevClose": "47.01",
+      "prevVolume": "18620700"
     },
     "DK": {
-      "price": "55.55",
-      "change": "-1.26%",
-      "prevClose": "56.26",
-      "prevVolume": "1088900"
+      "price": "56.80",
+      "change": "+2.25%",
+      "prevClose": "55.55",
+      "prevVolume": "1085000"
     },
     "SU": {
-      "price": "68.50",
-      "change": "+0.84%",
-      "prevClose": "67.93",
-      "prevVolume": "2599500"
+      "price": "69.30",
+      "change": "+1.17%",
+      "prevClose": "68.50",
+      "prevVolume": "5012200"
     },
     "MPWR": {
-      "price": "1299.29",
-      "change": "-0.61%",
-      "prevClose": "1307.28",
-      "prevVolume": "778900"
+      "price": "1357.80",
+      "change": "+4.5%",
+      "prevClose": "1299.29",
+      "prevVolume": "495800"
     },
     "LEN": {
-      "price": "76.32",
-      "change": "-2.86%",
-      "prevClose": "78.57",
-      "prevVolume": "2958500"
+      "price": "79.22",
+      "change": "+3.8%",
+      "prevClose": "76.32",
+      "prevVolume": "4823100"
     },
     "TMO": {
-      "price": "714.15",
-      "change": "+0.68%",
-      "prevClose": "709.34",
-      "prevVolume": "1729500"
+      "price": "696.40",
+      "change": "-2.49%",
+      "prevClose": "714.15",
+      "prevVolume": "1629300"
     },
     "NRG": {
-      "price": "97.07",
-      "change": "-1.64%",
-      "prevClose": "98.69",
-      "prevVolume": "3666900"
+      "price": "101.45",
+      "change": "+4.51%",
+      "prevClose": "97.07",
+      "prevVolume": "3462300"
     },
     "ZBRA": {
-      "price": "325.84",
-      "change": "+0.0%",
-      "prevClose": "325.83",
-      "prevVolume": "318500"
+      "price": "323.63",
+      "change": "-0.68%",
+      "prevClose": "325.84",
+      "prevVolume": "313000"
     },
     "PCG": {
-      "price": "14.30",
-      "change": "-0.42%",
-      "prevClose": "14.36",
-      "prevVolume": "25676200"
+      "price": "14.33",
+      "change": "+0.21%",
+      "prevClose": "14.30",
+      "prevVolume": "23038700"
     },
     "HUM": {
-      "price": "421.05",
-      "change": "-1.52%",
-      "prevClose": "427.56",
-      "prevVolume": "1169600"
+      "price": "424.00",
+      "change": "+0.7%",
+      "prevClose": "421.05",
+      "prevVolume": "680700"
     },
     "PANW": {
-      "price": "471.11",
-      "change": "+3.51%",
-      "prevClose": "455.14",
-      "prevVolume": "9433500"
+      "price": "455.87",
+      "change": "-3.23%",
+      "prevClose": "471.11",
+      "prevVolume": "10141600"
     },
     "CSCO": {
-      "price": "117.01",
-      "change": "+5.76%",
-      "prevClose": "110.64",
-      "prevVolume": "24660500"
+      "price": "120.57",
+      "change": "+3.04%",
+      "prevClose": "117.01",
+      "prevVolume": "34027500"
     },
     "STRL": {
-      "price": "281.97",
-      "change": "-0.16%",
-      "prevClose": "282.42",
-      "prevVolume": "677500"
+      "price": "298.91",
+      "change": "+6.01%",
+      "prevClose": "281.97",
+      "prevVolume": "436900"
     },
     "INTU": {
-      "price": "283.00",
-      "change": "+3.37%",
-      "prevClose": "273.77",
-      "prevVolume": "3921400"
+      "price": "284.44",
+      "change": "+0.51%",
+      "prevClose": "283.00",
+      "prevVolume": "3058600"
     },
     "LOW": {
-      "price": "230.36",
-      "change": "-1.28%",
-      "prevClose": "233.35",
-      "prevVolume": "2885100"
+      "price": "235.15",
+      "change": "+2.08%",
+      "prevClose": "230.36",
+      "prevVolume": "2757900"
     },
     "HAE": {
-      "price": "127.54",
-      "change": "-0.31%",
-      "prevClose": "127.94",
-      "prevVolume": "735000"
+      "price": "125.73",
+      "change": "-1.42%",
+      "prevClose": "127.54",
+      "prevVolume": "442000"
     },
     "AMAT": {
-      "price": "316.38",
-      "change": "+1.38%",
-      "prevClose": "312.06",
-      "prevVolume": "6356500"
+      "price": "325.98",
+      "change": "+3.03%",
+      "prevClose": "316.38",
+      "prevVolume": "5025200"
     },
     "MRK": {
-      "price": "143.85",
-      "change": "+0.56%",
-      "prevClose": "143.05",
-      "prevVolume": "13088700"
+      "price": "141.91",
+      "change": "-1.35%",
+      "prevClose": "143.85",
+      "prevVolume": "11205200"
     },
     "TSEM": {
-      "price": "124.99",
-      "change": "+1.14%",
-      "prevClose": "123.58",
-      "prevVolume": "3504200"
+      "price": "129.74",
+      "change": "+3.8%",
+      "prevClose": "124.99",
+      "prevVolume": "1482400"
     },
     "TRMB": {
-      "price": "54.76",
-      "change": "-0.11%",
-      "prevClose": "54.82",
-      "prevVolume": "2726200"
+      "price": "54.46",
+      "change": "-0.55%",
+      "prevClose": "54.76",
+      "prevVolume": "1721400"
     },
     "ANET": {
-      "price": "193.62",
-      "change": "+1.27%",
-      "prevClose": "191.20",
-      "prevVolume": "5699600"
+      "price": "195.00",
+      "change": "+0.71%",
+      "prevClose": "193.62",
+      "prevVolume": "8072300"
     },
     "NTAP": {
-      "price": "176.27",
-      "change": "+2.18%",
-      "prevClose": "172.51",
-      "prevVolume": "2280700"
+      "price": "180.82",
+      "change": "+2.58%",
+      "prevClose": "176.27",
+      "prevVolume": "1494000"
     },
     "AVT": {
-      "price": "75.91",
-      "change": "+1.23%",
-      "prevClose": "74.99",
-      "prevVolume": "1461700"
+      "price": "76.43",
+      "change": "+0.69%",
+      "prevClose": "75.91",
+      "prevVolume": "1103700"
     },
     "WK": {
-      "price": "69.04",
-      "change": "+2.4%",
-      "prevClose": "67.42",
-      "prevVolume": "557600"
+      "price": "67.70",
+      "change": "-1.94%",
+      "prevClose": "69.04",
+      "prevVolume": "492900"
     },
     "COHR": {
-      "price": "230.50",
-      "change": "-3.54%",
-      "prevClose": "238.95",
-      "prevVolume": "7497200"
+      "price": "240.76",
+      "change": "+4.45%",
+      "prevClose": "230.50",
+      "prevVolume": "5174300"
     },
     "TEM": {
-      "price": "62.17",
-      "change": "+1.22%",
-      "prevClose": "61.42",
-      "prevVolume": "3483500"
+      "price": "62.25",
+      "change": "+0.13%",
+      "prevClose": "62.17",
+      "prevVolume": "4362500"
     },
     "TSM": {
-      "price": "337.64",
-      "change": "-0.93%",
-      "prevClose": "340.80",
-      "prevVolume": "20388900"
+      "price": "341.43",
+      "change": "+1.12%",
+      "prevClose": "337.64",
+      "prevVolume": "13454300"
     },
     "CEG": {
-      "price": "240.12",
-      "change": "-1.28%",
-      "prevClose": "243.23",
-      "prevVolume": "2980900"
+      "price": "242.32",
+      "change": "+0.92%",
+      "prevClose": "240.12",
+      "prevVolume": "2907500"
     }
   }
 }
